@@ -1,0 +1,14 @@
+file 'image1.png
+duration 1
+file 'image2.png
+duration 1
+file 'image3.jpg
+duration 1
+file 'image4.webp
+duration 1
+file 'image5.png
+duration 1
+file 'image5.png
+duration 1
+file 'image6.jpeg
+duration 1

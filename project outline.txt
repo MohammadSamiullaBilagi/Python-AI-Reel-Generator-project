@@ -1,0 +1,9 @@
+first focus on create html page
+
+there focus on input tag for creating reel and create button
+
+here we uploaded files
+
+unique folders are created
+
+ and in that we are also saving the description as well
